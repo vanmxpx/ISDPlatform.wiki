@@ -5,4 +5,4 @@
 3. Add own game
 ![](https://github.com/vanmxpx/ISDPlatform/blob/Documentation/Documentation/Add%20own%20game.jpeg)
 4. Chatting
-![](https://github.com/vanmxpx/ISDPlatform/blob/Documentation/Documentation/Messaging))).jpeg)
+![]('https://github.com/vanmxpx/ISDPlatform/blob/Documentation/Documentation/Messaging))).jpeg')
